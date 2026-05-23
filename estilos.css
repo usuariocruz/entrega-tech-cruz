@@ -1,0 +1,241 @@
+/* fuente externa */
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* -------  ESTILO PARA BARRA  --------------------- */
+/* MENU */
+.navbar {
+    background-color: #f8f9fa; 
+    padding: 15px 0;
+    border-bottom: 2px solid #3498db; 
+}
+
+/* Flexbox Items */
+.nav-list {
+    display: flex;
+    justify-content: space-around; 
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Enlace */
+.nav-list a {
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold;
+    font-family: Arial, sans-serif; 
+    padding: 10px 20px;
+    transition: color 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+.nav-list a:hover {
+    color: #3498db; 
+}
+
+/* ------------------ BODY --------------------- */
+.productos {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px; 
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    border-radius: 10px;
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column; 
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+}
+
+.card__img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.card__content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card__title {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.card__description {
+    font-size: 0.9rem;
+    color: #666;
+    height: 40px; 
+}
+
+.card__price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2ecc71;
+}
+
+.card__btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.card__btn:hover {
+    background-color: #2980b9;
+}
+
+
+/* Titulo de la section */
+.productos__title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;   
+    text-align: center;      
+    font-size: 2.5rem;       
+    color: #333;            
+    margin-top: 40px;       
+    margin-bottom: 10px;    
+    text-transform: uppercase; 
+    letter-spacing: 2px;     
+}
+
+/* Raya decorativa  */
+.productos__title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #3498db; 
+    margin: 10px auto;         
+    border-radius: 2px;
+}
+
+/* ---------------------  ESTILO PARA RESEÑAS (GRID) --------------------- */
+.reseñas {
+    display: grid;  
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));  
+    gap: 25px;            
+    padding: 40px;        
+    background-color: #f4f4f4;
+}
+
+/* ---------------------  RESEÑAS --------------------- */
+.card-reseña {
+    background: white;
+    padding: 20px;                     
+    border: 1px solid #e0e0e0;        
+    border-radius: 10px;               
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
+    transition: all 0.3s ease;         
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Color dorado estrellas de FontAwesome */
+.estrellas {
+    color: #f1c40f;
+    margin-top: 10px;
+}
+
+/* 4. INTERACTIVIDAD CON PSEUDO-CLASES */
+.card-reseña:hover {   
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); 
+    border-color: #3498db; 
+}
+
+/* ---------------------  CONTACTO FORMULARIO --------------------- */
+#contacto {
+    padding: 40px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.contacto__form {
+    width: 100%;
+    max-width: 500px; 
+    display: flex;
+    flex-direction: column;  
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.contacto__form input,
+.contacto__form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease; 
+}
+
+/* Redimensionado vertical para el cuadro de mensaje */
+.contacto__form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Efecto :focus activa */
+.contacto__form input:focus,
+.contacto__form textarea:focus {
+    outline: none;
+    border-color: #3498db; 
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3); 
+    background-color: #fff;
+}
+/* ---------- FIN CONTACTO FORMULARIO -------- */
+/* MEDIA QUERY PARA PANTALLAS MENORES A 768PX */
+@media (max-width: 768px) { 
+    .reseñas {
+        grid-template-columns: 1fr;   
+        padding: 20px; 
+        gap: 15px;
+    }
+
+    /* -----------CSS Formulario dentro de la media query -----------*/
+    #contacto {
+        padding: 20px; 
+    }
+    .contacto__form {
+        padding: 20px; 
+    }
+    .contacto__form input,
+    .contacto__form textarea {
+        width: 100%; 
+        margin-bottom: 12px; 
+    }
+    /* ------ FIN CSS RESEÑA --------------------- */
+}
+

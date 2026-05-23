@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--                           En el <head> para la fuente   --> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">                            
+    
+                         <!--    Iconos   -->
+<!--la qweb awesomeno me dio el link, de la web https://cdnjs.com/libraries/font-awesome elegi link-->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="estilos.css">
+    <title>C6-PRACT 2</title>
+</head>
+<body>
+<!-- -------------------------BARRA DE NAVEGACION------------------------------- -->
+<header>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Productos</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ------------------------ CUERPO DE LA WEB----------------------------------- -->
+    <main>
+        <h2 class="productos__title">Nuestros productos destacados</h1>
+        <section class="productos">
+            <!-- Tarjeta 1 -->
+            <article class="card">
+                <img src="auricular.webp" alt="Producto 1" class="card__img">
+                <div class="card__content">
+                    <h3 class="card__title">Auriculares Pro</h3>
+                    <p class="card__description">Sonido envolvente con cancelación de ruido activa.</p>
+                    <p class="card__price">$15.500</p>
+                    <button class="card__btn">Agregar al carrito
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="aceite.webp" alt="Producto 2" class="card__img">
+                <div class="card__content">
+                    <h3 class="card__title">Aceite Natura</h3>
+                    <p class="card__description">Aceite Girasol Natura Botella sin TACC</p>
+                    <p class="card__price">$12.500</p>
+                    <button class="card__btn">Agregar al carrito
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </article>
+            
+            <article class="card">
+                <img src="sillagamer.webp" alt="Producto 3" class="card__img">
+                <div class="card__content">
+                    <h3 class="card__title">Silla Gamer</h3>
+                    <p class="card__description">Silla Gamer Ergonómica Reclinable</p>
+                    <p class="card__price">$135.000</p>
+                    <button class="card__btn">Agregar al carrito
+                        <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </article>
+        </section>
+    
+<!---------------------  SECCIÓN DE RESEÑAS ------------------------->
+    <h2 class="productos__title">Opiniones de Clientes</h2>
+    <section class="reseñas">
+        
+        <section class="card-reseña">
+            <div class="card__content">
+                <h3 class="card__title">Juan Pérez</h3>
+                <p class="card__description">"Excelente servicio y los auriculares se escuchan genial."</p>
+                <div class="estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+            </div>      
+        </section>
+
+        <section class="card-reseña">
+            <div class="card__content">
+                <h3 class="card__title">María López</h3>
+                <p class="card__description">"La silla gamer es súper cómoda para trabajar todo el día."</p>
+                <div class="estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+        </section>
+
+        <section class="card-reseña">
+            <div class="card__content">
+                <h3 class="card__title">Carlos Gómez</h3>
+                <p class="card__description">"Muy rápido el envío y el aceite llegó impecable."</p>
+                <div class="estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+        </section>
+    </section>
+  
+    <!----------------- CONTACTO ---------------->
+    <h2 class="productos__title">Contacto</h2>
+    <section id="contacto">
+        <form class="contacto__form">   
+            <input type="text" placeholder="Tu nombre" required>  
+            <input type="email" placeholder="Tu correo" required>   
+            <textarea placeholder="Tu mensaje" required></textarea>
+            <button type="submit" class="card__btn">Enviar Mensaje</button>
+        </form>
+    </section>
+    
+    
+    </main>
+</body>
+</html>
