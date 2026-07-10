@@ -32,45 +32,23 @@
 <!-- ------------------------ CUERPO DE LA WEB----------------------------------- -->
     <main>
         <h2 class="productos__title">Nuestros productos destacados</h1>
-        <section class="productos">
+        <section class="productos" id="contenedor-productos">
             <!-- Tarjeta 1 -->
-            <article class="card">
-                <img src="auricular.webp" alt="Producto 1" class="card__img">
-                <div class="card__content">
-                    <h3 class="card__title">Auriculares Pro</h3>
-                    <p class="card__description">Sonido envolvente con cancelación de ruido activa.</p>
-                    <p class="card__price">$15.500</p>
-                    <button class="card__btn">Agregar al carrito
-                        <i class="fas fa-shopping-cart"></i>
-                    </button>
-                </div>
-            </article>
-            
-            <article class="card">
-                <img src="aceite.webp" alt="Producto 2" class="card__img">
-                <div class="card__content">
-                    <h3 class="card__title">Aceite Natura</h3>
-                    <p class="card__description">Aceite Girasol Natura Botella sin TACC</p>
-                    <p class="card__price">$12.500</p>
-                    <button class="card__btn">Agregar al carrito
-                        <i class="fas fa-shopping-cart"></i>
-                    </button>
-                </div>
-            </article>
-            
-            <article class="card">
-                <img src="sillagamer.webp" alt="Producto 3" class="card__img">
-                <div class="card__content">
-                    <h3 class="card__title">Silla Gamer</h3>
-                    <p class="card__description">Silla Gamer Ergonómica Reclinable</p>
-                    <p class="card__price">$135.000</p>
-                    <button class="card__btn">Agregar al carrito
-                        <i class="fas fa-shopping-cart"></i>
-                    </button>
-                </div>
-            </article>
+            <!-- eliminamos las 3 tarjetas de la entrega 1 para que js lo realice desde script.js-->
+
         </section>
-    
+
+ <!--------------------- SECCIÓN DEL CARRITO --------------------->
+        <h2 class="productos__title">Tu Carrito de Compras</h2>
+        <section id="carrito">
+            <ul id="lista-carrito"></ul>
+            <button id="vaciar-carrito">Vaciar Carrito</button>
+        </section>        
+
+
+
+
+
 <!---------------------  SECCIÓN DE RESEÑAS ------------------------->
     <h2 class="productos__title">Opiniones de Clientes</h2>
     <section class="reseñas">
@@ -113,5 +91,7 @@
     
     
     </main>
+    <!--vinculamos el archivo nuevo script-js  -->
+    <script src="script.js"></script>
 </body>
 </html>
